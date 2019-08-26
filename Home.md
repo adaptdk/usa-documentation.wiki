@@ -1,1 +1,0 @@
-Welcome to Adapt USA documentation!
