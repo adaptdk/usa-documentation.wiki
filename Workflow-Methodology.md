@@ -70,7 +70,7 @@ We use [sprints](https://www.atlassian.com/agile/scrum/sprints) to organize our 
 
 Proper use of the ticketing system is especially important because we are a distributed team with different working hours.
 
-Developers should treat the comment section of a ticket as historical record. It's important for us to have a history of the thinking, rationale, and context behind each issue. This will be helpful to us in the future if we ever need to figure out why we did something a certain way. It will also help us to maintain transparency with the client and among our own team members.
+Developers should treat the comment section of a ticket as historical record. It's important for us to have a history of the thinking, rationale, and context behind each issue. This will be helpful to us in the future if we ever need to figure out why we did something a certain way. It will also help us to maintain transparency with the client and among our own team members. As a developer decides on high level implementation details, they should be recorded in the ticket.
 
 Each ticket should be assigned an estimate (in hours) by the project lead before it is assigned for implementation. **Important:** if the developer working the ticket does not agree with the estimate, it is their responsibility to communicate this to the project lead. In addition, if it becomes clear that the task will take longer than estimated, the implementing developer **must** socialize this to the project leader.
 
