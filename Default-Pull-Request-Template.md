@@ -1,3 +1,4 @@
+```
 Fixes issue [Jira Issue NUMBER](https://adaptdk.atlassian.net/browse/NUMBER)
   
 ## Summary of changes
@@ -15,3 +16,4 @@ Caveats, warnings, etc
 - [ ] Do this
 - [ ] Do that
 - [ ] Do one more thing
+```
