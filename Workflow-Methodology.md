@@ -81,7 +81,6 @@ Developers should treat the comment section of a ticket as historical record. It
 
 Each ticket should be assigned an estimate (in hours) by the project lead before it is assigned for implementation. **Important:** if the developer working the ticket does not agree with the estimate, it is their responsibility to communicate this to the project lead. In addition, if it becomes clear that the task will take longer than estimated, the implementing developer **must** socialize this to the project leader.
 
-
 Tickets in the active sprint are organized into columns. Those are:
   * To Do: Where tickets sit that have not been started yet
   * In Progress: Actively being worked on by a developer
@@ -101,22 +100,22 @@ Our development workflow centers around the [Gitflow](https://www.atlassian.com/
   * Fills out the PR template in Github
   * Assigns the PR to the project lead in Github
   * Adds a link to the PR in the "Pull Request" field of the Jira ticket
-- Project lead conducts code review + QA. Any and all feedback related to a PR is done in GitHub using the built-in review tools.
-- If the issue needs further work, the PR is assigned back to the developer, and the ticket is moved back into "In Progress" in Jira. This cycle repeats until the PR is merged to develop
-- Once PR is merged to develop, project lead moves the ticket into the "done" lane
-- Each night, an automated deployment is made to the dev environment from the develop branch. This ensures that we always have an environment with latest updates available for QA or client review
-- On the last day of the sprint, a release branch is cut from develop + deployed to stage for client review.
-- At this point, any further work to the release is done on the release branch.
-- Once the release is approved by the client, we begin the final deployment process
-    - Merge the release branch into develop + master branches
-    - Tag the master branch with the sprint number
-    - Push the master branch to production
-    - Run through deployment steps
-    - Add date + time of deployment to deployment ticket along with any important notes (issues encountered etc)
-    - Close deployment ticket
-    - Notify client of deployment
-    - Move any open issues into the next sprint
-    - Close out the current sprint and start the next one
+* Project lead conducts code review + QA. Any and all feedback related to a PR is done in GitHub using the built-in review tools.
+* If the issue needs further work, the PR is assigned back to the developer, and the ticket is moved back into `In Progress` in Jira. This cycle repeats until the PR is merged to develop
+* Once PR is merged to develop, project lead moves the ticket into the `Done` column
+* Each night, an automated deployment is made to the dev environment from the develop branch. This ensures that we always have an environment with latest updates available for QA or client review
+* On the last day of the sprint, a `release` branch is cut from `develop` branch + deployed to the stage environment for client review.
+* At this point, any further changes to the release are made on the `release` branch.
+* Once the release is approved by the client, we begin the final deployment process
+  * Merge the release branch into develop + master branches
+  * Tag the master branch with the sprint number
+  * Push the master branch to production
+  * Run through deployment steps
+  * Add date + time of deployment to deployment ticket along with any important notes (issues encountered etc)
+  * Close deployment ticket
+  * Notify client of deployment
+  * Move any open issues into the next sprint
+  * Close out the current sprint and start the next one
 
 ## Time tracking
 
