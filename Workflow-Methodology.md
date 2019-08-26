@@ -47,6 +47,12 @@ When we begin a new project, the following infrastructure needs to be establishe
   * The active sprint board should have the following Swimlanes
     * Development (JQL: `type != Administrative`)
     * Administrative (everything else)
+  * Use the following defaults
+    * Issue Type: Adapt USA Issue Type Scheme
+    * Issue Layout: Adapt USA Default
+    * Workflows: Adapt USA project scheme 1.0
+    * Screens: Adapt USA Screen Scheme
+    * Fields: Adapt USA Field Configuration
   * Link the project to the GitHub repository
   * Add any other relevant links to the project sidebar
   * Add client logo to project
@@ -83,9 +89,15 @@ Tickets in the active sprint are organized into columns. Those are:
 
 ## Development workflow
 
-- When dev begins working on a ticket, they move it from "ToDo" lane into "In progress"
-- Any and all communication related to a ticket goes in the comment section for that ticket. If there are manual deployment steps, these should be documented in the ticket and the lead developer should be tagged (via @) so that they are aware. Manual deployment steps should be moved into the deployment ticket for that sprint by the project lead.
-- Once dev is finished with a ticket, she moves it into "Internal Review" lane, creates a PR against the develop branch and assigns the PR to the project lead
+Our development workflow centers around the [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). You should be familiar with the general concepts before reading further.
+
+* When a developer begins working on a ticket, they first move it from the `To Do` column into the `In Progress` column. This gives everyone on the team insight into the current state of the sprint.
+* Any and all communication related to a ticket should be entered in the comment section for that ticket. Keeping communication organized is vital to our success.
+* If there are manual deployment steps, these should be documented in the ticket and the lead developer should be tagged (via @). The project lead should then move the manual deployment steps into the deployment ticket for that sprint.
+* Once the developer is finished with a ticket, she:
+  * Moves the ticket into the `Internal Review` column
+  * Creates a pull request (PR) against the `develop` branch and assigns the PR to the project lead
+  
     - We should have a field on each Jira ticket to link to a specific PR. This field should allow for multiple links as issues sometimes require multiple PRs
     - In the PR, we should have testing steps defined, as well as anything to be aware of. I can take what Savas does and tweak to my liking.
 - Project lead conducts code review + QA. Any and all feedback related to a PR is done in GitHub using the built-in review tools.
