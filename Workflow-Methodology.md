@@ -57,6 +57,7 @@ When we begin a new project, the following infrastructure needs to be establishe
 We use [sprints](https://www.atlassian.com/agile/scrum/sprints) to organize our work. This is how sprints should be set up:
 
 * Our preferred sprint length is 2 weeks. This should be configured as a due date in order to socialize the deadline amongst the project team.
+  * For maintenance projects, it is acceptable to leave a sprint open with no deadline. Maintenance projects typically do not have many active issues, so we do not need to open and close sprints needlessly.
 * Each sprint should have the following administrative tickets created for time tracking purposes.
   * `Project Management: Sprint #`: Used to track work not directly related to an existing ticket, such as meetings.
   * `Deployment: Sprint #`: Used to track time spent on deployments, as well as any manual deployment steps specific to this deployment.
@@ -67,23 +68,18 @@ We use [sprints](https://www.atlassian.com/agile/scrum/sprints) to organize our 
 
 ## Ticketing workflow
 
-Each ticket will be assigned an estimate (in hours) upon creation. Use tempo to record this estimate.
+Proper use of the ticketing system is especially important because we are a distributed team with different working hours.
 
-Every project that Adapt USA works on will follow the same ticketing flow + use the same Jira configuration. This will reduce context switching between projects.
+Developers should treat the comment section of a ticket as historical record. It's important for us to have a history of the thinking, rationale, and context behind each issue. This will be helpful to us in the future if we ever need to figure out why we did something a certain way. It will also help us to maintain transparency with the client and among our own team members.
 
-- All new tickets go into the backlog initially
-- There is always 1 active sprint
-    - For active projects, our default sprint length is 2 weeks (though this can be adapted based on need)
-    - Use the tools that Jira provides for scheduling a sprint start + end date
-    - For maintenance projects, we can leave an active sprint open indefinitely
-- At the end of a sprint, any open issues get bumped into the next sprint
-- Developers should treat the comment section of a ticket as a work log. It's important for us to have a history of the thinking, rationale, and context behind each issue. This historical record will be helpful to us in the future if we ever need to figure out why we did something a certain way. It will also help us to maintain transparency with the client and amongst our own team members. Working with a distributed team requires a certain level of trust, so seeing an active ticket thread lets us survey a given project easily, even if we aren't actively involved.
-- Tickets in the active sprint are organized into swim lanes. Those are:
-    - Todo (where tickets sit that have not been started yet)
-    - In Progress (actively being worked on by a developer)
-    - Internal Review (catch all for code review + internal QA)
-    - Done (merged into develop branch)
-- The project lead will manage ticket creation, setting up the sprint + assigning issues to devs
+Each ticket should be assigned an estimate (in hours) by the project lead before it is assigned for implementation. **Important:** if the developer working the ticket does not agree with the estimate, it is their responsibility to communicate this to the project lead. In addition, if it becomes clear that the task will take longer than estimated, the implementing developer **must** socialize this to the project leader.
+
+
+Tickets in the active sprint are organized into columns. Those are:
+  * To Do: Where tickets sit that have not been started yet
+  * In Progress: Actively being worked on by a developer
+  * Internal Review: Catch all for code review + internal QA
+  * Done: Merged into develop branch
 
 ## Development workflow
 
