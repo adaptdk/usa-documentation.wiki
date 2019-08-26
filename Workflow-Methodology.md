@@ -37,6 +37,7 @@ When we begin a new project, the following infrastructure needs to be establishe
 
 * Create a new repository on GitHub under the `adaptdk` organization.
   * Set team access as needed.
+* [Setup](https://help.github.com/en/articles/creating-a-pull-request-template-for-your-repository) the [pull request template](https://github.com/adaptdk/usa-documentation/wiki/Default-Pull-Request-Template) in the project repository.
 * Create a new project in Jira
   * Use the "Adapt USA project scheme 1.0" workflow
   * The active sprint board should have the following columns
