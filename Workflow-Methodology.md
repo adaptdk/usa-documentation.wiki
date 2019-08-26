@@ -67,7 +67,7 @@ We use [sprints](https://www.atlassian.com/agile/scrum/sprints) to organize our 
   * For maintenance projects, it is acceptable to leave a sprint open with no deadline. Maintenance projects typically do not have many active issues, so we do not need to open and close sprints needlessly.
 * Each sprint should have the following administrative tickets created for time tracking purposes.
   * `Project Management: Sprint #`: Used to track work not directly related to an existing ticket, such as meetings.
-  * `Deployment: Sprint #`: Used to track time spent on deployments, as well as any manual deployment steps specific to this deployment.
+  * `Deployment: Sprint #`: Used to track time spent on deployments, as well as any manual deployment steps specific to this deployment. Use [this template](https://github.com/adaptdk/usa-documentation/wiki/Deployment-Ticket-Template) for deployment tickets.
 * If a previous sprint was active, that sprint should be set to `Complete`. Both the `Project Management` & `Deployment` tickets should be closed. Any open tickets should be moved into the next sprint.
 * The project lead should assign an estimate to each ticket (in hours). This is used for planning purposes, as well as to set expectations with the assigned developer.
 * The project lead should assign each ticket in the sprint to a developer based on that developers capacity & the estimates developed in the previous step.
@@ -106,16 +106,7 @@ Our development workflow centers around the [Gitflow](https://www.atlassian.com/
 * Each night, an automated deployment is made to the dev environment from the develop branch. This ensures that we always have an environment with latest updates available for QA or client review
 * On the last day of the sprint, a `release` branch is cut from `develop` branch + deployed to the stage environment for client review.
 * At this point, any further changes to the release are made on the `release` branch.
-* Once the release is approved by the client, we begin the final deployment process
-  * Merge the release branch into develop + master branches
-  * Tag the master branch with the sprint number
-  * Push the master branch to production
-  * Run through deployment steps
-  * Add date + time of deployment to deployment ticket along with any important notes (issues encountered etc)
-  * Close deployment ticket
-  * Notify client of deployment
-  * Move any open issues into the next sprint
-  * Close out the current sprint and start the next one
+* Once the release is approved by the client the project lead runs through the steps in the deployment ticket
 
 ## Time tracking
 
