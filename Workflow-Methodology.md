@@ -115,7 +115,7 @@ Our development workflow centers around the [Gitflow](https://www.atlassian.com/
 
 ## Client communication
 
-* We should strive to make client communication as visible as possible to everyone involved in the project. This communication is a historical record that we can use to justify our actions + decision making.
+* We strive to make client communication as visible as possible to everyone involved in the project. This communication is a historical record that we can use to justify our actions + decision making.
 * As much as possible, we should be conducting client communication in Basecamp
 * Non technical clients should not be granted access to Jira
 * Technical clients that prefer a more hands on approach can be granted Jira access if needed
