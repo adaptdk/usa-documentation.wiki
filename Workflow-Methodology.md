@@ -96,10 +96,10 @@ Our development workflow centers around the [Gitflow](https://www.atlassian.com/
 * If there are manual deployment steps, these should be documented in the ticket and the lead developer should be tagged (via @). The project lead should then move the manual deployment steps into the deployment ticket for that sprint.
 * Once the developer is finished with a ticket, she:
   * Moves the ticket into the `Internal Review` column
-  * Creates a pull request (PR) against the `develop` branch and assigns the PR to the project lead
-  
-    - We should have a field on each Jira ticket to link to a specific PR. This field should allow for multiple links as issues sometimes require multiple PRs
-    - In the PR, we should have testing steps defined, as well as anything to be aware of. I can take what Savas does and tweak to my liking.
+  * Creates a pull request (PR) against the `develop` branch
+  * Fills out the PR template in Github
+  * Assigns the PR to the project lead in Github
+  * Adds a link to the PR in the "Pull Request" field of the Jira ticket
 - Project lead conducts code review + QA. Any and all feedback related to a PR is done in GitHub using the built-in review tools.
 - If the issue needs further work, the PR is assigned back to the developer, and the ticket is moved back into "In Progress" in Jira. This cycle repeats until the PR is merged to develop
 - Once PR is merged to develop, project lead moves the ticket into the "done" lane
