@@ -9,7 +9,7 @@ These rules aren't set in stone. In the [words of Orwell](https://www.writingcla
 
 ## Typography
 
-- (RFS)[https://github.com/twbs/rfs]: Responsive type sizing
+- [RFS](https://github.com/twbs/rfs): Responsive type sizing
 
 ## CSS
 
