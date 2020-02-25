@@ -14,7 +14,6 @@ These rules aren't set in stone. In the [words of Orwell](https://www.writingcla
 ## CSS
 
 - [Sass](https://sass-lang.com): Do I need to explain? (we prefer the `.scss` syntax)
-- [TailwindCSS](https://tailwindcss.com): Utility CSS library. Using this helps reduce the amount of custom sass we need to write. [Pay attention to file size](https://tailwindcss.com/docs/controlling-file-size/) when using this tool. Check out the [Drupal 8 starter](https://github.com/adaptdk/drupal8-starter) for an example of Tailwind + Purge CSS + Laravel mix
 
 ## VDOM JS Framework
 
@@ -23,4 +22,4 @@ These rules aren't set in stone. In the [words of Orwell](https://www.writingcla
 ## Component Spacing
 
 - Prefer `margin-bottom` and avoid `margin-top` for component spacing. This helps ensure components can be re-arranged without breaking the layout.
-- Use a standard unit for `margin-bottom` so that components will each have the same spacing (further encouraging re-arranging). If the project uses tailwind, use the [margin utility classes](https://tailwindcss.com/docs/margin), for instance: `.mb-10`.
+- Use a standard unit for `margin-bottom` so that components will each have the same spacing (further encouraging re-arranging).
