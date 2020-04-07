@@ -29,7 +29,7 @@ At the end of this phase, we should know the following:
   * What is driving the timeline?
   * What is the budget sensitivity?
 
-Once detailed requirements are gathered from the client, they get recorded as one (or more) tickets in Jira.
+Once detailed requirements are gathered from the client, they get recorded as one (or more) tickets in Github.
 
 ## Project setup
 
@@ -97,19 +97,19 @@ Our development workflow centers around the [Gitflow](https://www.atlassian.com/
 
 ## Time tracking
 
-* All time should be logged to a specific ticket in tempo in real time. We need real time insight into how long each task is taking so that we can track the budget.
-* It is recommended to use the [Tempo plugin for chrome](https://chrome.google.com/webstore/detail/tempo/nlpnopimcnncncmmjdijebhlmkfandpl?hl=en-US) to make time tracking easier
+* All time should be logged to a specific ticket in Harvest.
+* It is recommended to use the [Harvest plugin for chrome](https://chrome.google.com/webstore/detail/harvest-time-tracker/fbpiglieekigmkeebmeohkelfpjjlaia?hl=en) to make time tracking easier (Firefox equivalent looks to exist)
 
 ## Client communication
 
 * We strive to make client communication as visible as possible to everyone involved in the project. This communication is a historical record that we can use to justify our actions + decision making.
 * As much as possible, we should be conducting client communication in Basecamp
-* Non technical clients should not be granted access to Jira
-* Technical clients that prefer a more hands on approach can be granted Jira access if needed
+* Non technical clients should not be granted access to Github
+* Technical clients that prefer a more hands on approach can be granted Github access if needed
 
 ## Tooling
 
-- Git repo: github
-- Ticketing: github
+- Git repo: Github
+- Ticketing: Github
 - Time tracking: Harvest
 - Client communication: Basecamp
