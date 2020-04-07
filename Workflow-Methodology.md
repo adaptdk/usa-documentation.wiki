@@ -38,40 +38,28 @@ When we begin a new project, the following infrastructure needs to be establishe
 * Create a new repository on GitHub under the `adaptdk` organization.
   * Set team access as needed.
 * [Setup](https://help.github.com/en/articles/creating-a-pull-request-template-for-your-repository) the [pull request template](https://github.com/adaptdk/usa-documentation/wiki/Pull-Request-Template) in the project repository.
-* Create a new project in Jira
-  * Use the "Adapt USA project scheme 1.0" workflow
-  * Create a board of type "Scrum"
-  * The active sprint board should have the following columns
-    * To Do
-    * In Progress
-    * Internal Review
-    * Done
-  * The active sprint board should have the following Swimlanes
-    * Development (JQL: `type != Administrative`)
-    * Administrative (everything else)
-  * Use the following defaults
-    * Issue Type: Adapt USA Issue Type Scheme
-    * Issue Layout: Adapt USA Default
-    * Workflows: Adapt USA project scheme 1.0
-    * Screens: Adapt USA Screen Scheme
-    * Fields: Adapt USA Field Configuration
-  * Link the project to the GitHub repository
-  * Add any other relevant links to the project sidebar
-  * Add client logo to project
+* Create a new Workspace in Zenhub
+  * Ensure that the following Pipelines are in place:
+    * New Issues: Where issues go that have yet to be prioritized
+    * Backlog: Issues move into the Backlog once they are assigned to a developer and are ready for implemntation
+    * In Progress: Issues that are currently being worked on
+    * Review / QA: Catchall for code review and functional QA
+    * Done: Merged into the main development branch, but not yet deployed to production
+    * Closed: Deployed to production
 * Create a new project in Basecamp & invite relevant team members (including client team members)
+  * Add all relevant artifacts to the docs section in Basecamp
+* Create a new project in Harvest and add relevant team members
 
-## Sprint setup
+## Milestone setup
 
-We use [sprints](https://www.atlassian.com/agile/scrum/sprints) to organize our work. This is how sprints should be set up:
+We use milestones to organize our work. This is how milestones should be set up:
 
-* Our preferred sprint length is 2 weeks. This should be configured as a due date in order to socialize the deadline amongst the project team.
-  * For maintenance projects, it is acceptable to leave a sprint open with no deadline. Maintenance projects typically do not have many active issues, so we do not need to open and close sprints needlessly.
-* Each sprint should have the following administrative tickets created for time tracking purposes.
-  * `Project Management: Sprint #`: Used to track work not directly related to an existing ticket, such as meetings.
-  * `Deployment: Sprint #`: Used to track time spent on deployments, as well as any manual deployment steps specific to this deployment. Use [this template](https://github.com/adaptdk/usa-documentation/wiki/Deployment-Ticket-Template) for deployment tickets.
-* If a previous sprint was active, that sprint should be set to `Complete`. Both the `Project Management` & `Deployment` tickets should be closed. Any open tickets should be moved into the next sprint.
-* The project lead should assign an estimate to each ticket (in hours). This is used for planning purposes, as well as to set expectations with the assigned developer.
-* The project lead should assign each ticket in the sprint to a developer based on that developers capacity & the estimates developed in the previous step.
+* Our preferred milestone length is 2 weeks.
+  * For maintenance projects, it is acceptable not to create milestones. Maintenance projects typically do not have many active issues, so we do not need to open and close milestones needlessly.
+* At the start of each milestone, the following tasks should be completed by the project lead / PM:
+  * Create a deployment ticket to be used to track time spent on deployments, as well as any manual deployment steps specific to this deployment. Use [this template](https://github.com/adaptdk/usa-documentation/wiki/Deployment-Ticket-Template) for deployment tickets.
+  * Assign an estimate to each ticket (in hours). This is used for planning purposes, as well as to set expectations with the assigned developer. Technically, Zenhub tracks estimates as story points, but we find these to be too vague for the context in which we operate.
+  * Assign each ticket in the sprint to a developer based on that developers capacity & the estimates developed in the previous step.
 
 
 ## Ticketing workflow
@@ -82,32 +70,30 @@ Developers should treat the comment section of a ticket as historical record. It
 
 Each ticket should be assigned an estimate (in hours) by the project lead before it is assigned for implementation. **Important:** if the developer working the ticket does not agree with the estimate, it is their responsibility to communicate this to the project lead. In addition, if it becomes clear that the task will take longer than estimated, the implementing developer **must** socialize this to the project leader.
 
-Tickets in the active sprint are organized into columns. Those are:
-  * To Do: Where tickets sit that have not been started yet
+Tickets in the active sprint are organized into pipelines. Those are:
+  * Backlog: Where tickets sit that have not been started yet
   * In Progress: Actively being worked on by a developer
-  * Internal Review: Catch all for code review + internal QA
-  * Done: Merged into develop branch
+  * Review / QA: Catch all for code review + internal QA
+  * Done: Merged into develop branch, but not yet deployed to production
+  * Closed: Deployed to production
 
 ## Development workflow
 
 Our development workflow centers around the [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow). You should be familiar with the general concepts before reading further.
 
-* When a developer begins working on a ticket, they first move it from the `To Do` column into the `In Progress` column. This gives everyone on the team insight into the current state of the sprint.
+* When a developer begins working on a ticket, they first move it from the `Backlog` column into the `In Progress` column. This gives everyone on the team insight into the current state of the sprint.
 * Any and all communication related to a ticket should be entered in the comment section for that ticket. Keeping communication organized is vital to our success.
 * If there are manual deployment steps, these should be documented in the ticket and the lead developer should be tagged (via @). The project lead should then move the manual deployment steps into the deployment ticket for that sprint.
 * Once the developer is finished with a ticket, she:
-  * Moves the ticket into the `Internal Review` column
+  * Moves the ticket into the `Review / QA` column
   * Creates a pull request (PR) against the `develop` branch
   * Fills out the PR template in Github
   * Assigns the PR to the project lead in Github
-  * Adds a link to the PR in the "Pull Request" field of the Jira ticket
+  * Connects the PR with the ticket via Zenhub's UI
 * Project lead conducts code review + QA. Any and all feedback related to a PR is done in GitHub using the built-in review tools.
-* If the issue needs further work, the PR is assigned back to the developer, and the ticket is moved back into `In Progress` in Jira. This cycle repeats until the PR is merged to develop
+* If the issue needs further work, the PR is assigned back to the developer, and the ticket is moved back into `In Progress`. This cycle repeats until the PR is merged to develop
 * Once PR is merged to develop, project lead moves the ticket into the `Done` column
-* Each night, an automated deployment is made to the dev environment from the develop branch. This ensures that we always have an environment with latest updates available for QA or client review
-* On the last day of the sprint, a `release` branch is cut from `develop` branch + deployed to the stage environment for client review.
-* At this point, any further changes to the release are made on the `release` branch.
-* Once the release is approved by the client the project lead runs through the steps in the deployment ticket
+* On the last day of the milestone, the work from that was completed in the milestone is deployed to production.
 
 ## Time tracking
 
@@ -124,6 +110,6 @@ Our development workflow centers around the [Gitflow](https://www.atlassian.com/
 ## Tooling
 
 - Git repo: github
-- Ticketing: Jira
-- Time tracking: Jira (tempo)
+- Ticketing: github
+- Time tracking: Harvest
 - Client communication: Basecamp
