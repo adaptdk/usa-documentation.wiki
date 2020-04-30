@@ -18,6 +18,7 @@ These rules aren't set in stone. In the [words of Orwell](https://www.writingcla
 ## VDOM JS Framework
 
 - [Preact](https://preactjs.com/): If you are considering using React, please first consider Preact in order to reduce bundle size.
+  - [Preact-cli](https://github.com/preactjs/preact-cli): Check out the project templates for good common sense project starting points.
 
 ## Component Spacing
 
