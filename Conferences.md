@@ -5,6 +5,7 @@ Please add/update this list to point to conferences that you are interested in.
 
 Name | Dates | Notes
 ---- | ---- | -----
+[Svelte Summit](https://sveltesummit.com) | Oct 18, 2020 | Svelte. Videos at youtube.
 [PerfMattersConf](https://perfmattersconf.com) | Mar 31, 2020 | Web Performance
 [SunshinePHP](https://2020.sunshinephp.com) | Feb 06, 2020 | PHP
 [SymfonyLive](https://live.symfony.com) | Nov 21, 2019 | PHP
@@ -18,4 +19,3 @@ Name | Dates | Notes
 [PHP[tek]](https://tek.phparch.com) | May 21, 2019 | PHP
 [Midwest PHP](https://midwestphp.org) | Apr 02, 2019 | PHP
 [VueConf](https://us.vuejs.org) | Mar 02, 2019 | Vue.js
-[Svelte Summit](https://sveltesummit.com) | Oct 18, 2020 | Svelte. Videos at youtube.
