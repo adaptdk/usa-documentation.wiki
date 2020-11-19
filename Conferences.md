@@ -19,3 +19,4 @@ Name | Dates | Notes
 [PHP[tek]](https://tek.phparch.com) | May 21, 2019 | PHP
 [Midwest PHP](https://midwestphp.org) | Apr 02, 2019 | PHP
 [VueConf](https://us.vuejs.org) | Mar 02, 2019 | Vue.js
+[Chrome Devsummit](https://developer.chrome.com/devsummit/schedule/) | Dec 9 & 10, 2020 | Web Perf, Tooling, Best Practices
